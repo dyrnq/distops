@@ -31,11 +31,11 @@
     <parent>
         <groupId>org.noear</groupId>
         <artifactId>solon-parent</artifactId>
-        <version>4.1.1</version>
+        <version>4.2.0</version>
     </parent>
     <packaging>jar</packaging>
 
-    <!-- Overrides for the versions solon-parent 4.1.1 pins down.
+    <!-- Overrides for the versions solon-parent 4.2.0 pins down.
          Only entries that actually reach the classpath are listed. -->
     <dependencyManagement>
         <dependencies>
@@ -45,7 +45,8 @@
                 <artifactId>snakeyaml</artifactId>
                 <version>2.7</version>
             </dependency>
-            <!-- 9.10 -> 9.11.1, pulled in by solon-proxy -->
+            <!-- 9.11.1, pulled in by solon-proxy (solon-parent 4.2.0 pins the
+                 same version; kept here as an explicit pin) -->
             <dependency>
                 <groupId>org.ow2.asm</groupId>
                 <artifactId>asm</artifactId>
@@ -57,7 +58,7 @@
                 <artifactId>lombok</artifactId>
                 <version>1.18.48</version>
             </dependency>
-            <!-- 1.4.5 -> 1.4.9, pulled in by wood-solon-plugin. solon-parent only
+            <!-- 1.4.9, pulled in by wood-solon-plugin. solon-parent only
                  declares a <wood.version> property but never manages org.noear:wood
                  itself, so the property override does not reach it; only an explicit
                  dependencyManagement entry does. -->
@@ -66,7 +67,7 @@
                 <artifactId>wood</artifactId>
                 <version>1.4.9</version>
             </dependency>
-            <!-- 1.4.5 -> 1.4.9, the Kotlin extension of wood; kept in lockstep
+            <!-- 1.4.9, the Kotlin extension of wood; kept in lockstep
                  with org.noear:wood above so the two never drift apart. -->
             <dependency>
                 <groupId>org.noear</groupId>
