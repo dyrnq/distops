@@ -87,8 +87,8 @@ curl --retry 3 -f#SL https://github.com/just-containers/s6-overlay/releases/down
 curl --retry 3 -f#SL https://github.com/just-containers/s6-overlay/releases/download/v${S6_OVERLAY_VERSION}/s6-overlay-noarch.tar.xz | tar -Jxpv -C /; \
 curl --retry 3 -f#SL https://github.com/just-containers/s6-overlay/releases/download/v${S6_OVERLAY_VERSION}/s6-overlay-symlinks-noarch.tar.xz | tar -Jxpv -C /; \
 curl --retry 3 -f#SL https://github.com/distribution/distribution/releases/download/v${DISTRIBUTION_VERSION}/registry_${DISTRIBUTION_VERSION}_linux_${distributionArch}.tar.gz | tar -xvz -C /usr/local/bin/ registry; \
-curl --retry 3 -f#SL https://ghfast.top/github.com/dyrnq/skopeo-binary/releases/download/v${SKOPEO_VER}/skopeo-linux-${distributionArch}.tar.xz | tar -xvJ -C /usr/local/bin; \
-curl --retry 3 -f#SL https://ghfast.top/github.com/regclient/regclient/releases/download/v${REGCLIENT_VER}/regctl-linux-${distributionArch} -o /usr/local/bin/regctl; \
+curl --retry 3 -f#SL https://github.com/dyrnq/skopeo-binary/releases/download/v${SKOPEO_VER}/skopeo-linux-${distributionArch}.tar.xz | tar -xvJ -C /usr/local/bin; \
+curl --retry 3 -f#SL https://github.com/regclient/regclient/releases/download/v${REGCLIENT_VER}/regctl-linux-${distributionArch} -o /usr/local/bin/regctl; \
 chmod +x /usr/local/bin/registry; \
 chmod +x /usr/local/bin/regctl; \
 chmod +x /usr/local/bin/skopeo; \
