@@ -55,9 +55,9 @@ function addLog(d) {
 function add_finalStatus(d) {
     if (typeof d !== 'undefined' && d !== null && typeof d.finalStatus !== 'undefined' && d.finalStatus!==null) {
         if (d.finalStatus == 1) {
-            return '完成';
+            return commonStr.done;
         }else if(d.finalStatus == 2) {
-            return '异常';
+            return commonStr.abnormal;
         }else {
             return d.finalStatus;
         }
@@ -86,8 +86,8 @@ layui.code({
     preview: false,
     header: true,
     text: {
-      code: '多行文本,每行一条数据,格式为: <b>name,url,autoJob</b>,如果只有一列则为<b>url<b/>', // 默认:  </>
-      preview: '预览栏标题' // 默认: Preview
+      code: commonStr.multiLineFormat, // 默认:  </>
+      preview: commonStr.previewTitle // 默认: Preview
     }
 });
 
@@ -168,20 +168,20 @@ $('#addOver3').click(function(){
         , height: 'full-30'
         , even: true
         , url: ctx + '/api/account' //数据接口
-        , title: '用户表'
+        , title: commonStr.userTable
         , page: true //开启分页
             , limit: getPageLimit()
             , limits: cfg.pageLimits
         , toolbar: '#toolbarDemo' //开启工具栏，此处显示默认图标，可以自定义模板，详见文档
         , defaultToolbar: ['filter', 'exports', 'print', { //自定义头部工具栏右侧图标。如无需自定义，去除该参数即可
-            title: '提示'
+            title: commonStr.prompt
             , layEvent: 'LAYTABLE_TIPS'
             , icon: 'layui-icon-tips'
         }]
         , totalRow: false //开启合计行
         , cols: [[ //表头
             {type: 'checkbox', fixed: 'left'}
-            , {field: 'id', title: 'id', width: 200, sort: true, fixed: 'left', totalRowText: '合计：'}
+            , {field: 'id', title: 'id', width: 200, sort: true, fixed: 'left', totalRowText: commonStr.totalRow}
             , {field: 'username', title: 'username', width: 100}
             , {field: 'password', title: 'password', width: 200}
             , {field: 'instId', title: 'instId',width: 100}
@@ -423,7 +423,7 @@ $('#addOver3').click(function(){
 
   //监听Tab切换
   element.on('tab(demo)', function(data){
-    layer.tips('切换了 '+ data.index +'：'+ this.innerHTML, this, {
+    layer.tips(commonStr.switchedTip + ' ' + data.index + commonStr.colon + this.innerHTML, this, {
       tips: 1
     });
   });})

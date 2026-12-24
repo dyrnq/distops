@@ -51,7 +51,7 @@
                                     <div class="layui-form-item layui-form-text">
                                         <label class="layui-form-label">xml</label>
                                         <div class="layui-input-block">
-                                            <textarea name="xml" placeholder="请输入内容" class="layui-textarea"></textarea>
+                                            <textarea name="xml" placeholder="${i18n.get('commonStr.inputTip')}" class="layui-textarea"></textarea>
                                         </div>
                                         <pre>
 e.g.<code class="xml">
@@ -63,8 +63,8 @@ e.g.<code class="xml">
 </code></pre>
                                     </div>
                                     <div class="layui-form-item">
-                                        <button class="layui-btn" lay-submit lay-filter="demo2">确认</button>
-                                        <button type="reset" class="layui-btn layui-btn-primary">重置</button>
+                                        <button class="layui-btn" lay-submit lay-filter="demo2">${i18n.get("commonStr.confirm")}</button>
+                                        <button type="reset" class="layui-btn layui-btn-primary">${i18n.get("commonStr.reset")}</button>
                                     </div>
                                 </form>
 
@@ -103,7 +103,7 @@ e.g.<code class="xml">
     <div class="layui-btn-container">
         <button class="layui-btn layui-btn-sm layui-btn-normal" lay-event="add" class="hidden-panel"><i class="layui-icon  layui-icon-add-1"></i></button>
         <button class="layui-btn layui-btn-sm" lay-event="deleteSelected"><i class="layui-icon  layui-icon-delete"></i></button>
-        <button class="layui-btn layui-btn-sm" lay-event="getCheckData" class="hidden-panel">获取选中行数据</button>
+        <button class="layui-btn layui-btn-sm" lay-event="getCheckData" class="hidden-panel">${i18n.get("commonStr.getSelected")}</button>
         <button class="layui-btn layui-btn-sm" lay-event="statusAll1" class="hidden-panel">${i18n.get("commonStr.batchEnable")}</button>
         <button class="layui-btn layui-btn-sm" lay-event="statusAll0" class="hidden-panel">${i18n.get("commonStr.batchDisable")}</button>
         <span id="yourDiv" class="layui-btn layui-btn-primary layui-border-red" class="hidden-panel"></span>

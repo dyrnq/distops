@@ -24,7 +24,7 @@ function addLink(d) {
     }
    if (addLink.length > 0) {
        let editBtn = '<button type="button" class="layui-btn layui-btn-normal layui-btn-xs" lay-event="edit">' + commonStr.edit + '</button>'
-       let changePassBtn = '<button type="button" class="layui-btn layui-btn-normal layui-btn-xs" lay-event="changePass">改密</button>'
+       let changePassBtn = '<button type="button" class="layui-btn layui-btn-normal layui-btn-xs" lay-event="changePass">' + commonStr.changePass + '</button>'
        let delBtn  = '<button type="button" class="layui-btn layui-btn-danger layui-btn-xs" lay-event="del">'+commonStr.del+'</button>'
        return editBtn+'&nbsp;'+changePassBtn+'&nbsp;'+delBtn;
    }
@@ -122,20 +122,20 @@ $('#addOver').click(function(){
         elem: '#demo'
         ,height: 620
         ,url: ctx + '/api/user' //数据接口
-        ,title: '用户表'
+        ,title: commonStr.userTable
         ,page: true //开启分页
         , limit: getPageLimit()
         , limits: cfg.pageLimits
         ,toolbar: '#toolbarDemo' //开启工具栏，此处显示默认图标，可以自定义模板，详见文档
         , defaultToolbar: ['filter', 'exports', 'print', { //自定义头部工具栏右侧图标。如无需自定义，去除该参数即可
-            title: '提示'
+            title: commonStr.prompt
             , layEvent: 'LAYTABLE_TIPS'
             , icon: 'layui-icon-tips'
         }]
         ,totalRow: false //开启合计行
         ,cols: [[ //表头
             {type: 'checkbox', fixed: 'left'}
-            ,{field: 'id', title: 'id', width: 100, sort: true, fixed: 'left', totalRowText: '合计：'}
+            ,{field: 'id', title: 'id', width: 100, sort: true, fixed: 'left', totalRowText: commonStr.totalRow}
             ,{field: 'name', title: 'name', width: 80}
             ,{field: 'email', title: 'email', width: 200}
             ,{field: 'phone', title: 'phone', width: 200}
@@ -300,7 +300,7 @@ $('#addOver').click(function(){
 
     //监听Tab切换
     element.on('tab(demo)', function(data){
-        layer.tips('切换了 '+ data.index +'：'+ this.innerHTML, this, {
+        layer.tips(commonStr.switchedTip + ' ' + data.index + commonStr.colon + this.innerHTML, this, {
             tips: 1
         });
     });

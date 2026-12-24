@@ -23,6 +23,7 @@ jwt:
 
 solon:
 #  debug: 1
+  locale: zh_CN #默认语言(可不配，默认取系统语言)
   app:
     name: distops
   view:

@@ -146,17 +146,17 @@ function loadChildManifests(ociList) {
         , height: 'full-30'
         , even: true
         , data: ociList
-        , title: 'OCI 架构列表'
+        , title: commonStr.ociArchList
         , page: false
         , toolbar: '#toolbarDemo'
         , defaultToolbar: ['filter', 'exports', 'print', {
-            title: '提示'
+            title: commonStr.prompt
             , layEvent: 'LAYTABLE_TIPS'
             , icon: 'layui-icon-tips'
         }]
         , totalRow: false
         , cols: [[
-            {type: 'numbers', title: '序号', width: 60}
+            {type: 'numbers', title: commonStr.serialNo, width: 60}
             , {field: 'platform', title: 'Platform', width: 200, templet: function(d){
                 var platform = d.os || 'unknown';
                 if (d.osArch) {
@@ -207,7 +207,7 @@ function formatSize(bytes) {
 function copyDigest(digest) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(digest).then(function() {
-            layer.msg('已复制到剪贴板');
+            layer.msg(commonStr.copiedToClip);
         });
     } else {
         var ta = document.createElement('textarea');
@@ -218,7 +218,7 @@ function copyDigest(digest) {
         ta.select();
         document.execCommand('copy');
         document.body.removeChild(ta);
-        layer.msg('已复制到剪贴板');
+        layer.msg(commonStr.copiedToClip);
     }
 }
 
@@ -318,7 +318,7 @@ window.copyPullCmdByIndex = function(index) {
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(cmd).then(function() {
-            layer.msg('已复制');
+            layer.msg(commonStr.copied);
         });
     } else {
         var ta = document.createElement('textarea');
@@ -329,6 +329,6 @@ window.copyPullCmdByIndex = function(index) {
         ta.select();
         document.execCommand('copy');
         document.body.removeChild(ta);
-        layer.msg('已复制');
+        layer.msg(commonStr.copied);
     }
 };

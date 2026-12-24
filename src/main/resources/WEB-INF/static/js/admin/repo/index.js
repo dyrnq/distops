@@ -61,13 +61,13 @@ $('#add').click(function(){
         , height: 'full-30'
         , even: true
         , url: ctx + '/api/repo'
-        , title: 'repo 表'
+        , title: commonStr.repoTable
         , page: true
         , limit: getPageLimit()
         , limits: cfg.pageLimits
         , toolbar: '#toolbarDemo'
         , defaultToolbar: ['filter', 'exports', 'print', {
-            title: '提示'
+            title: commonStr.prompt
             , layEvent: 'LAYTABLE_TIPS'
             , icon: 'layui-icon-tips'
         }]

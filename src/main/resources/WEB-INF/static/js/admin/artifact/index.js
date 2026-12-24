@@ -96,13 +96,13 @@ $('#addOver').click(function(){
         , height: 'full-30'
         , even: true
         , url: repoId ? ctx + '/api/artifact/byRepo?repoId=' + repoId : ctx + '/api/artifact'
-        , title: 'artifact 表'
+        , title: commonStr.artifactTable
         , page: true
         , limit: getPageLimit()
         , limits: cfg.pageLimits
         , toolbar: '#toolbarDemo'
         , defaultToolbar: ['filter', 'exports', 'print', {
-            title: '提示'
+            title: commonStr.prompt
             , layEvent: 'LAYTABLE_TIPS'
             , icon: 'layui-icon-tips'
         }]

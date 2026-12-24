@@ -37,24 +37,19 @@ input[name='param']{
                 <div class="layui-row layui-col-space15">
                     <div class="layui-col-md6">
                         <div class="layui-card">
-                            <div class="layui-card-header">项目介绍</div>
+                            <div class="layui-card-header">${i18n.get("about.intro")}</div>
                             <div class="layui-card-body">
-                                ${projectName} is a collection of tools for operations and maintenance surrounding the Docker registry(CNCF distribution).
+                                ${projectName} ${i18n.get("about.desc")}
 
 
                                 <br/><br/>
-                                <b>Features:</b>
+                                <b>${i18n.get("about.features")}</b>
                                 <br/><br/>
 
-                                <br/>- Multi distribution support
-                                <br/>- Config private registry Or proxy registry
-                                <br/>- Auth server for Multi distribution
-                                <br/>- Auth type include None,silly, htpasswd, and token
-                                <br/>- create jwks dynamic
-                                <br/>- create read-only account dynamic
+                                ${i18n.get("about.featureList")}
 
                                 <br/><br/>
-                                <b>Code repo:</b>
+                                <b>${i18n.get("about.codeRepo")}</b>
                                 <br/><br/>
                                 <a href="https://github.com/dyrnq/distops" target="_blank">
                                     <i class="layui-icon layui-icon-link"></i> github.com/dyrnq/distops
@@ -65,7 +60,7 @@ input[name='param']{
                     </div>
                     <div class="layui-col-md6">
                         <div class="layui-card">
-                            <div class="layui-card-header">技术栈</div>
+                            <div class="layui-card-header">${i18n.get("about.techStack")}</div>
                             <div class="layui-card-body">
 <!--                                <li>JDK8</li>-->
                                 <li><a href="https://maven.apache.org/" target="_blank">Apache maven</a></li>
@@ -87,7 +82,7 @@ input[name='param']{
                 <div class="layui-row layui-col-space15">
                     <div class="layui-col-md6">
                         <div class="layui-card">
-                            <div class="layui-card-header">开发人员</div>
+                            <div class="layui-card-header">${i18n.get("about.developers")}</div>
                             <div class="layui-card-body">
                                 <table class="layui-hide" id="ID-table-demo-data"></table>
                             </div>
@@ -99,7 +94,7 @@ input[name='param']{
                 <div class="layui-row layui-col-space15">
                     <div class="layui-col-md6">
                         <div class="layui-card">
-                            <div class="layui-card-header">常见问题</div>
+                            <div class="layui-card-header">${i18n.get("about.faq")}</div>
                             <div class="layui-card-body">
 
 

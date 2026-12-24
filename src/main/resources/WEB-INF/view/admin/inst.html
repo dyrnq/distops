@@ -223,7 +223,7 @@ input[name='param']{
             <div class="layui-form-item">
                 <label class="layui-form-label">${i18n.get("commonStr.data")}</label>
                 <div class="layui-input-block">
-                    <textarea name="data" placeholder="多行文本框" class="layui-textarea"></textarea>
+                    <textarea name="data" placeholder="${i18n.get('commonStr.multiLine')}" class="layui-textarea"></textarea>
                 </div>
             </div>
 
@@ -261,7 +261,7 @@ rocketmq,https://archive.apache.org/dist/rocketmq/4.9.8/rocketmq-all-4.9.8-bin-r
         <button class="layui-btn layui-btn-sm layui-btn-normal" lay-event="add"><i class="layui-icon  layui-icon-add-1"></i></button>
         <button class="layui-btn layui-btn-sm" lay-event="more">${i18n.get("commonStr.batch")}<i class="layui-icon layui-icon-down layui-font-12"></i></button>
         <button class="layui-btn layui-btn-sm" lay-event="deleteSelected" class="hidden-panel"><i class="layui-icon  layui-icon-delete"></i></button>
-        <button class="layui-btn layui-btn-sm" lay-event="getCheckData" class="hidden-panel">获取选中行数据</button>
+        <button class="layui-btn layui-btn-sm" lay-event="getCheckData" class="hidden-panel">${i18n.get("commonStr.getSelected")}</button>
 <!--        <button class="layui-btn layui-btn-sm" lay-event="batchAdd">批量新增</button>-->
         <button class="layui-btn layui-btn-sm" lay-event="statusAll0" class="hidden-panel">${i18n.get("commonStr.batchDisable")}</button>
         <span id="jwtDiv" class="layui-btn layui-btn-danger layui-btn-sm layui-btn-radius" class="hidden-panel"></span>
