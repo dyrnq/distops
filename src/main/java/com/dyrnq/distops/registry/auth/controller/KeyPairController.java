@@ -4,19 +4,20 @@ import com.dyrnq.distops.registry.auth.KeyPairInfo;
 import com.dyrnq.distops.registry.auth.KeyPairManager;
 import java.util.HashMap;
 import java.util.Map;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Controller;
 import org.noear.solon.annotation.Inject;
 import org.noear.solon.annotation.Mapping;
 import org.noear.solon.annotation.Param;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * REST Controller for key pair generation and management
  */
-@Slf4j
 @Controller
 @Mapping("/auth/keys")
 public class KeyPairController {
+    private static final Logger log = LoggerFactory.getLogger(KeyPairController.class);
 
     @Inject
     private KeyPairManager keyPairManager;

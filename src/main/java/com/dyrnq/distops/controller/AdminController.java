@@ -1,7 +1,6 @@
 package com.dyrnq.distops.controller;
 
 import com.dyrnq.distops.CfgExtractor;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.Utils;
 import org.noear.solon.annotation.Controller;
 import org.noear.solon.annotation.Inject;
@@ -10,12 +9,14 @@ import org.noear.solon.annotation.Path;
 import org.noear.solon.core.handle.Context;
 import org.noear.solon.core.handle.ModelAndView;
 import org.noear.solon.i18n.annotation.I18n;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Mapping("admin")
 @Controller
 @I18n
-@Slf4j
 public class AdminController extends BaseController {
+    private static final Logger log = LoggerFactory.getLogger(AdminController.class);
 
     @Inject
     CfgExtractor cfgExtractor;

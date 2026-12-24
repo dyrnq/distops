@@ -4,15 +4,16 @@ import java.security.NoSuchAlgorithmException;
 import java.util.Base64;
 import javax.crypto.KeyGenerator;
 import javax.crypto.SecretKey;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Component;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * HMAC Key Generator for HS256/HS384/HS512
  */
-@Slf4j
 @Component
 public class HMACKeyGenerator {
+    private static final Logger log = LoggerFactory.getLogger(HMACKeyGenerator.class);
 
     /**
      * Generate HMAC secret key

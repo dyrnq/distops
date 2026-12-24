@@ -7,12 +7,14 @@ import ${item};
 </#list>
 import ${full_domain};
 import ${package_name}.*;
-import lombok.extern.slf4j.Slf4j;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import java.util.*;
 
 @Component
-@Slf4j
 public class ${domain}Mapper extends BaseMapperWrap<${domain}> {
+
+    private static final Logger log = LoggerFactory.getLogger(${domain}Mapper.class);
 
     public ${domain}Mapper() {
         super(null, ${domain}.class, ${domain}.TABLE_NAME);

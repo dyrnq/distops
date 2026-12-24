@@ -4,14 +4,16 @@ import cn.hutool.core.codec.Base64;
 import com.dyrnq.distops.dso.UserMapper;
 import com.dyrnq.distops.model.User;
 import com.dyrnq.utils.BCryptPasswordEncoder;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Component;
 import org.noear.solon.annotation.Inject;
 import org.noear.solon.i18n.I18nUtil;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Component
-@Slf4j
 public class BusinessLogic {
+    private static final Logger log = LoggerFactory.getLogger(BusinessLogic.class);
+
     @Inject
     UserMapper userMapper;
 

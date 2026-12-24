@@ -5,14 +5,16 @@ import com.dyrnq.distops.Constants;
 import com.dyrnq.distops.dso.GlobalConfigMapper;
 import com.dyrnq.distops.dso.InstMapper;
 import com.dyrnq.distops.model.GlobalConfig;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Component;
 import org.noear.solon.annotation.Init;
 import org.noear.solon.annotation.Inject;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Component
-@Slf4j
 public class RegistrySuperGen {
+    private static final Logger log = LoggerFactory.getLogger(RegistrySuperGen.class);
+
     @Inject
     private GlobalConfigMapper globalConfigMapper;
 

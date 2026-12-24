@@ -5,16 +5,17 @@ import java.security.spec.RSAKeyGenParameterSpec;
 import java.util.Base64;
 import java.util.HashMap;
 import java.util.Map;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Component;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * RSA key pair generator for JWT token signing
  * Supports RS256, RS384, RS512, PS256, PS384, PS512 algorithms
  */
-@Slf4j
 @Component
 public class RSAKeyPairGenerator implements KeyPairGeneratorService {
+    private static final Logger log = LoggerFactory.getLogger(RSAKeyPairGenerator.class);
 
     private static final String KEY_TYPE_RSA = "RSA";
     private static final String ALG_RS256 = "RS256";

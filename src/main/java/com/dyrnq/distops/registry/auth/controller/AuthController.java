@@ -18,14 +18,16 @@ import java.time.format.DateTimeFormatter;
 import java.util.*;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.*;
 import org.noear.solon.core.handle.Context;
 import org.noear.solon.serialization.snack4.Snack4StringSerializer;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
-@Slf4j
 @Controller
 public class AuthController {
+    private static final Logger log = LoggerFactory.getLogger(AuthController.class);
+
     private static final Pattern SCOPE_PATTERN = Pattern.compile("([a-z0-9]+)(\\([a-z0-9]+\\))?");
     private static final String DEFAULT_ISSUER = "docker-auth-server";
 

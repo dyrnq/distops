@@ -1,12 +1,12 @@
 package com.dyrnq.distops.model;
 
 import java.io.Serializable;
-import lombok.Data;
+import java.util.Objects;
 import org.noear.wood.annotation.*;
+
 // import io.swagger.v3.oas.annotations.media.Schema;
 
 @Table("repo")
-@Data
 // repo
 // @Schema(name = "Repo", description = "repo")
 public class Repo implements Serializable {
@@ -83,4 +83,99 @@ public class Repo implements Serializable {
     public String instName;
     // Customize END
 
+    public Long getId() {
+        return this.id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public Long getInstId() {
+        return this.instId;
+    }
+
+    public void setInstId(Long instId) {
+        this.instId = instId;
+    }
+
+    public String getRepoName() {
+        return this.repoName;
+    }
+
+    public void setRepoName(String repoName) {
+        this.repoName = repoName;
+    }
+
+    public Integer getArtifactCount() {
+        return this.artifactCount;
+    }
+
+    public void setArtifactCount(Integer artifactCount) {
+        this.artifactCount = artifactCount;
+    }
+
+    public java.time.LocalDateTime getLastPushed() {
+        return this.lastPushed;
+    }
+
+    public void setLastPushed(java.time.LocalDateTime lastPushed) {
+        this.lastPushed = lastPushed;
+    }
+
+    public String getDescription() {
+        return this.description;
+    }
+
+    public void setDescription(String description) {
+        this.description = description;
+    }
+
+    public String getInstName() {
+        return this.instName;
+    }
+
+    public void setInstName(String instName) {
+        this.instName = instName;
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) {
+            return true;
+        }
+        if (!(o instanceof Repo)) {
+            return false;
+        }
+        Repo other = (Repo) o;
+        return Objects.equals(this.id, other.id)
+                && Objects.equals(this.instId, other.instId)
+                && Objects.equals(this.repoName, other.repoName)
+                && Objects.equals(this.artifactCount, other.artifactCount)
+                && Objects.equals(this.lastPushed, other.lastPushed)
+                && Objects.equals(this.description, other.description)
+                && Objects.equals(this.instName, other.instName);
+    }
+
+    @Override
+    public int hashCode() {
+        int result = 1;
+        result = 31 * result + Objects.hashCode(this.id);
+        result = 31 * result + Objects.hashCode(this.instId);
+        result = 31 * result + Objects.hashCode(this.repoName);
+        result = 31 * result + Objects.hashCode(this.artifactCount);
+        result = 31 * result + Objects.hashCode(this.lastPushed);
+        result = 31 * result + Objects.hashCode(this.description);
+        result = 31 * result + Objects.hashCode(this.instName);
+        return result;
+    }
+
+    @Override
+    public String toString() {
+        return "Repo(" + "id=" + this.id + ", instId=" + this.instId + ", repoName=" + this.repoName
+                + ", artifactCount=" + this.artifactCount + ", lastPushed=" + this.lastPushed + ", description="
+                + this.description + ", instName=" + this.instName + ")";
+    }
+
+    public Repo() {}
 }

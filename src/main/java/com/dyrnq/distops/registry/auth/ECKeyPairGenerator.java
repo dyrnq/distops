@@ -5,16 +5,17 @@ import java.security.spec.ECGenParameterSpec;
 import java.util.Base64;
 import java.util.HashMap;
 import java.util.Map;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Component;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * EC (Elliptic Curve) key pair generator for JWT token signing
  * Supports ES256, ES384, ES512 algorithms
  */
-@Slf4j
 @Component
 public class ECKeyPairGenerator implements KeyPairGeneratorService {
+    private static final Logger log = LoggerFactory.getLogger(ECKeyPairGenerator.class);
 
     private static final String KEY_TYPE_EC = "EC";
     private static final String ALG_ES256 = "ES256";

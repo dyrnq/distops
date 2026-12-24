@@ -8,10 +8,7 @@ import org.noear.wood.annotation.*;
 
 
 
-import lombok.Data;
-
 @Table("${table}")
-@Data
 //${tableComment!}
 <#if openapi><#else>//</#if>@Schema(name = "${domain}", description = "${tableComment!}")
 public class ${domain} implements Serializable {
@@ -33,6 +30,16 @@ public ${item.fieldType!} ${item.fieldName!};
 </#list>
 
 
+<#list fieldList as item>
+public ${item.fieldType!} get${item.fieldName?cap_first}() {
+    return this.${item.fieldName!};
+}
+
+public void set${item.fieldName?cap_first}(${item.fieldType!} ${item.fieldName!}) {
+    this.${item.fieldName!} = ${item.fieldName!};
+}
+
+</#list>
 
 <#list fieldList as item>
 public static final String ${item.finalFieldName!}="${item.columnName!}";

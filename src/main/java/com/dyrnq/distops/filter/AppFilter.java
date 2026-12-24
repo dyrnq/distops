@@ -7,7 +7,6 @@ import com.dyrnq.distops.CookieName;
 import com.dyrnq.utils.VersionUtils;
 import java.util.HashMap;
 import java.util.Map;
-import lombok.extern.slf4j.Slf4j;
 import org.apache.commons.lang3.Strings;
 import org.noear.solon.annotation.Component;
 import org.noear.solon.annotation.Inject;
@@ -15,10 +14,13 @@ import org.noear.solon.core.handle.Context;
 import org.noear.solon.core.handle.Filter;
 import org.noear.solon.core.handle.FilterChain;
 import org.noear.solon.i18n.I18nUtil;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Component
-@Slf4j
 public class AppFilter implements Filter {
+    private static final Logger log = LoggerFactory.getLogger(AppFilter.class);
+
     @Inject("${solon.app.name}")
     String projectName;
 

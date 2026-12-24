@@ -7,17 +7,18 @@ import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.impl.DefaultClaims;
 import java.util.HashMap;
 import java.util.Map;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Controller;
 import org.noear.solon.annotation.Inject;
 import org.noear.solon.annotation.Mapping;
 import org.noear.solon.core.handle.Context;
 import org.noear.solon.core.handle.Result;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Mapping("token")
 @Controller
-@Slf4j
 public class TokenController extends BaseController {
+    private static final Logger log = LoggerFactory.getLogger(TokenController.class);
 
     @Inject
     BusinessLogic businessLogic;

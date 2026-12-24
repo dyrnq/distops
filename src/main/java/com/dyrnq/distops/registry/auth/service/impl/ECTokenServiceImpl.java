@@ -7,15 +7,14 @@ import com.dyrnq.distops.registry.auth.util.NimbusJwtService;
 import com.nimbusds.jose.JOSEException;
 import java.util.List;
 import java.util.Map;
-import lombok.RequiredArgsConstructor;
-import lombok.extern.slf4j.Slf4j;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * ECDSA Token Service Implementation using Nimbus JOSE+JWT
  */
-@Slf4j
-@RequiredArgsConstructor
 public class ECTokenServiceImpl implements ITokenService {
+    private static final Logger log = LoggerFactory.getLogger(ECTokenServiceImpl.class);
 
     private final Inst inst;
 
@@ -92,5 +91,9 @@ public class ECTokenServiceImpl implements ITokenService {
             log.error("Failed to create ECDSA token", e);
             throw new RuntimeException("Failed to create ECDSA token", e);
         }
+    }
+
+    public ECTokenServiceImpl(Inst inst) {
+        this.inst = inst;
     }
 }

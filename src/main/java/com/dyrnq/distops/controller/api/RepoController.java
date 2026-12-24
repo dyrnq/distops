@@ -9,17 +9,18 @@ import com.dyrnq.distops.dso.RepoMapper;
 import com.dyrnq.distops.model.Repo;
 import com.dyrnq.distops.service.dto.RepoQuery;
 import java.util.List;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Controller;
 import org.noear.solon.annotation.Inject;
 import org.noear.solon.annotation.Mapping;
 import org.noear.solon.core.handle.Context;
 import org.noear.solon.core.handle.Result;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Mapping("api/repo")
 @Controller
-@Slf4j
 public class RepoController extends ApiController {
+    private static final Logger log = LoggerFactory.getLogger(RepoController.class);
 
     @Inject
     RepoMapper repoMapper;

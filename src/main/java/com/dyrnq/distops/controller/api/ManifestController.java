@@ -6,18 +6,19 @@ import com.dyrnq.distops.controller.PageResult;
 import com.dyrnq.distops.dso.ManifestMapper;
 import com.dyrnq.distops.model.Manifest;
 import java.util.List;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Controller;
 import org.noear.solon.annotation.Inject;
 import org.noear.solon.annotation.Mapping;
 import org.noear.solon.core.handle.Context;
 import org.noear.solon.core.handle.Result;
 import org.noear.wood.IPage;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Mapping("api/manifest")
 @Controller
-@Slf4j
 public class ManifestController extends ApiController {
+    private static final Logger log = LoggerFactory.getLogger(ManifestController.class);
 
     @Inject
     ManifestMapper manifestMapper;

@@ -1,12 +1,12 @@
 package com.dyrnq.distops.model;
 
 import java.io.Serializable;
-import lombok.Data;
+import java.util.Objects;
 import org.noear.wood.annotation.*;
+
 // import io.swagger.v3.oas.annotations.media.Schema;
 
 @Table("artifact")
-@Data
 // artifact表
 // @Schema(name = "Artifact", description = "artifact表")
 public class Artifact implements Serializable {
@@ -128,4 +128,140 @@ public class Artifact implements Serializable {
 
     // Customize END
 
+    public Long getId() {
+        return this.id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public Long getInstId() {
+        return this.instId;
+    }
+
+    public void setInstId(Long instId) {
+        this.instId = instId;
+    }
+
+    public Long getRepoId() {
+        return this.repoId;
+    }
+
+    public void setRepoId(Long repoId) {
+        this.repoId = repoId;
+    }
+
+    public String getRepoName() {
+        return this.repoName;
+    }
+
+    public void setRepoName(String repoName) {
+        this.repoName = repoName;
+    }
+
+    public Long getManifestId() {
+        return this.manifestId;
+    }
+
+    public void setManifestId(Long manifestId) {
+        this.manifestId = manifestId;
+    }
+
+    public String getTagName() {
+        return this.tagName;
+    }
+
+    public void setTagName(String tagName) {
+        this.tagName = tagName;
+    }
+
+    public String getFullName() {
+        return this.fullName;
+    }
+
+    public void setFullName(String fullName) {
+        this.fullName = fullName;
+    }
+
+    public java.time.LocalDateTime getCreated() {
+        return this.created;
+    }
+
+    public void setCreated(java.time.LocalDateTime created) {
+        this.created = created;
+    }
+
+    public java.time.LocalDateTime getLastPushed() {
+        return this.lastPushed;
+    }
+
+    public void setLastPushed(java.time.LocalDateTime lastPushed) {
+        this.lastPushed = lastPushed;
+    }
+
+    public java.time.LocalDateTime getLastPulled() {
+        return this.lastPulled;
+    }
+
+    public void setLastPulled(java.time.LocalDateTime lastPulled) {
+        this.lastPulled = lastPulled;
+    }
+
+    public java.time.LocalDateTime getUpdatedAt() {
+        return this.updatedAt;
+    }
+
+    public void setUpdatedAt(java.time.LocalDateTime updatedAt) {
+        this.updatedAt = updatedAt;
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) {
+            return true;
+        }
+        if (!(o instanceof Artifact)) {
+            return false;
+        }
+        Artifact other = (Artifact) o;
+        return Objects.equals(this.id, other.id)
+                && Objects.equals(this.instId, other.instId)
+                && Objects.equals(this.repoId, other.repoId)
+                && Objects.equals(this.repoName, other.repoName)
+                && Objects.equals(this.manifestId, other.manifestId)
+                && Objects.equals(this.tagName, other.tagName)
+                && Objects.equals(this.fullName, other.fullName)
+                && Objects.equals(this.created, other.created)
+                && Objects.equals(this.lastPushed, other.lastPushed)
+                && Objects.equals(this.lastPulled, other.lastPulled)
+                && Objects.equals(this.updatedAt, other.updatedAt);
+    }
+
+    @Override
+    public int hashCode() {
+        int result = 1;
+        result = 31 * result + Objects.hashCode(this.id);
+        result = 31 * result + Objects.hashCode(this.instId);
+        result = 31 * result + Objects.hashCode(this.repoId);
+        result = 31 * result + Objects.hashCode(this.repoName);
+        result = 31 * result + Objects.hashCode(this.manifestId);
+        result = 31 * result + Objects.hashCode(this.tagName);
+        result = 31 * result + Objects.hashCode(this.fullName);
+        result = 31 * result + Objects.hashCode(this.created);
+        result = 31 * result + Objects.hashCode(this.lastPushed);
+        result = 31 * result + Objects.hashCode(this.lastPulled);
+        result = 31 * result + Objects.hashCode(this.updatedAt);
+        return result;
+    }
+
+    @Override
+    public String toString() {
+        return "Artifact(" + "id=" + this.id + ", instId=" + this.instId + ", repoId=" + this.repoId + ", repoName="
+                + this.repoName + ", manifestId=" + this.manifestId + ", tagName=" + this.tagName + ", fullName="
+                + this.fullName + ", created=" + this.created + ", lastPushed=" + this.lastPushed + ", lastPulled="
+                + this.lastPulled + ", updatedAt=" + this.updatedAt + ")";
+    }
+
+    public Artifact() {}
 }

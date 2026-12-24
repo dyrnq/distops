@@ -1,12 +1,12 @@
 package com.dyrnq.distops.model;
 
 import java.io.Serializable;
-import lombok.Data;
+import java.util.Objects;
 import org.noear.wood.annotation.*;
+
 // import io.swagger.v3.oas.annotations.media.Schema;
 
 @Table("artifact_manifest_view")
-@Data
 // VIEW
 // @Schema(name = "ArtifactManifestView", description = "VIEW")
 public class ArtifactManifestView implements Serializable {
@@ -268,4 +268,306 @@ public class ArtifactManifestView implements Serializable {
     public String instName;
     // Customize END
 
+    public Long getId() {
+        return this.id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public Long getInstId() {
+        return this.instId;
+    }
+
+    public void setInstId(Long instId) {
+        this.instId = instId;
+    }
+
+    public Long getRepoId() {
+        return this.repoId;
+    }
+
+    public void setRepoId(Long repoId) {
+        this.repoId = repoId;
+    }
+
+    public String getRepoName() {
+        return this.repoName;
+    }
+
+    public void setRepoName(String repoName) {
+        this.repoName = repoName;
+    }
+
+    public String getTagName() {
+        return this.tagName;
+    }
+
+    public void setTagName(String tagName) {
+        this.tagName = tagName;
+    }
+
+    public String getFullName() {
+        return this.fullName;
+    }
+
+    public void setFullName(String fullName) {
+        this.fullName = fullName;
+    }
+
+    public java.time.LocalDateTime getArtifactCreated() {
+        return this.artifactCreated;
+    }
+
+    public void setArtifactCreated(java.time.LocalDateTime artifactCreated) {
+        this.artifactCreated = artifactCreated;
+    }
+
+    public java.time.LocalDateTime getArtifactLastPushed() {
+        return this.artifactLastPushed;
+    }
+
+    public void setArtifactLastPushed(java.time.LocalDateTime artifactLastPushed) {
+        this.artifactLastPushed = artifactLastPushed;
+    }
+
+    public java.time.LocalDateTime getLastPulled() {
+        return this.lastPulled;
+    }
+
+    public void setLastPulled(java.time.LocalDateTime lastPulled) {
+        this.lastPulled = lastPulled;
+    }
+
+    public Long getManifestId() {
+        return this.manifestId;
+    }
+
+    public void setManifestId(Long manifestId) {
+        this.manifestId = manifestId;
+    }
+
+    public String getDigest() {
+        return this.digest;
+    }
+
+    public void setDigest(String digest) {
+        this.digest = digest;
+    }
+
+    public String getMediaType() {
+        return this.mediaType;
+    }
+
+    public void setMediaType(String mediaType) {
+        this.mediaType = mediaType;
+    }
+
+    public Long getSize() {
+        return this.size;
+    }
+
+    public void setSize(Long size) {
+        this.size = size;
+    }
+
+    public Long getCompressedSize() {
+        return this.compressedSize;
+    }
+
+    public void setCompressedSize(Long compressedSize) {
+        this.compressedSize = compressedSize;
+    }
+
+    public String getOsArch() {
+        return this.osArch;
+    }
+
+    public void setOsArch(String osArch) {
+        this.osArch = osArch;
+    }
+
+    public String getOs() {
+        return this.os;
+    }
+
+    public void setOs(String os) {
+        this.os = os;
+    }
+
+    public String getOsVersion() {
+        return this.osVersion;
+    }
+
+    public void setOsVersion(String osVersion) {
+        this.osVersion = osVersion;
+    }
+
+    public String getVariant() {
+        return this.variant;
+    }
+
+    public void setVariant(String variant) {
+        this.variant = variant;
+    }
+
+    public String getFeatures() {
+        return this.features;
+    }
+
+    public void setFeatures(String features) {
+        this.features = features;
+    }
+
+    public String getParentDigest() {
+        return this.parentDigest;
+    }
+
+    public void setParentDigest(String parentDigest) {
+        this.parentDigest = parentDigest;
+    }
+
+    public java.time.LocalDateTime getManifestCreated() {
+        return this.manifestCreated;
+    }
+
+    public void setManifestCreated(java.time.LocalDateTime manifestCreated) {
+        this.manifestCreated = manifestCreated;
+    }
+
+    public java.time.LocalDateTime getManifestLastPushed() {
+        return this.manifestLastPushed;
+    }
+
+    public void setManifestLastPushed(java.time.LocalDateTime manifestLastPushed) {
+        this.manifestLastPushed = manifestLastPushed;
+    }
+
+    public String getAnnotations() {
+        return this.annotations;
+    }
+
+    public void setAnnotations(String annotations) {
+        this.annotations = annotations;
+    }
+
+    public String getConfigDigest() {
+        return this.configDigest;
+    }
+
+    public void setConfigDigest(String configDigest) {
+        this.configDigest = configDigest;
+    }
+
+    public String getPushedBy() {
+        return this.pushedBy;
+    }
+
+    public void setPushedBy(String pushedBy) {
+        this.pushedBy = pushedBy;
+    }
+
+    public Integer getPushCount() {
+        return this.pushCount;
+    }
+
+    public void setPushCount(Integer pushCount) {
+        this.pushCount = pushCount;
+    }
+
+    public String getInstName() {
+        return this.instName;
+    }
+
+    public void setInstName(String instName) {
+        this.instName = instName;
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) {
+            return true;
+        }
+        if (!(o instanceof ArtifactManifestView)) {
+            return false;
+        }
+        ArtifactManifestView other = (ArtifactManifestView) o;
+        return Objects.equals(this.id, other.id)
+                && Objects.equals(this.instId, other.instId)
+                && Objects.equals(this.repoId, other.repoId)
+                && Objects.equals(this.repoName, other.repoName)
+                && Objects.equals(this.tagName, other.tagName)
+                && Objects.equals(this.fullName, other.fullName)
+                && Objects.equals(this.artifactCreated, other.artifactCreated)
+                && Objects.equals(this.artifactLastPushed, other.artifactLastPushed)
+                && Objects.equals(this.lastPulled, other.lastPulled)
+                && Objects.equals(this.manifestId, other.manifestId)
+                && Objects.equals(this.digest, other.digest)
+                && Objects.equals(this.mediaType, other.mediaType)
+                && Objects.equals(this.size, other.size)
+                && Objects.equals(this.compressedSize, other.compressedSize)
+                && Objects.equals(this.osArch, other.osArch)
+                && Objects.equals(this.os, other.os)
+                && Objects.equals(this.osVersion, other.osVersion)
+                && Objects.equals(this.variant, other.variant)
+                && Objects.equals(this.features, other.features)
+                && Objects.equals(this.parentDigest, other.parentDigest)
+                && Objects.equals(this.manifestCreated, other.manifestCreated)
+                && Objects.equals(this.manifestLastPushed, other.manifestLastPushed)
+                && Objects.equals(this.annotations, other.annotations)
+                && Objects.equals(this.configDigest, other.configDigest)
+                && Objects.equals(this.pushedBy, other.pushedBy)
+                && Objects.equals(this.pushCount, other.pushCount)
+                && Objects.equals(this.instName, other.instName);
+    }
+
+    @Override
+    public int hashCode() {
+        int result = 1;
+        result = 31 * result + Objects.hashCode(this.id);
+        result = 31 * result + Objects.hashCode(this.instId);
+        result = 31 * result + Objects.hashCode(this.repoId);
+        result = 31 * result + Objects.hashCode(this.repoName);
+        result = 31 * result + Objects.hashCode(this.tagName);
+        result = 31 * result + Objects.hashCode(this.fullName);
+        result = 31 * result + Objects.hashCode(this.artifactCreated);
+        result = 31 * result + Objects.hashCode(this.artifactLastPushed);
+        result = 31 * result + Objects.hashCode(this.lastPulled);
+        result = 31 * result + Objects.hashCode(this.manifestId);
+        result = 31 * result + Objects.hashCode(this.digest);
+        result = 31 * result + Objects.hashCode(this.mediaType);
+        result = 31 * result + Objects.hashCode(this.size);
+        result = 31 * result + Objects.hashCode(this.compressedSize);
+        result = 31 * result + Objects.hashCode(this.osArch);
+        result = 31 * result + Objects.hashCode(this.os);
+        result = 31 * result + Objects.hashCode(this.osVersion);
+        result = 31 * result + Objects.hashCode(this.variant);
+        result = 31 * result + Objects.hashCode(this.features);
+        result = 31 * result + Objects.hashCode(this.parentDigest);
+        result = 31 * result + Objects.hashCode(this.manifestCreated);
+        result = 31 * result + Objects.hashCode(this.manifestLastPushed);
+        result = 31 * result + Objects.hashCode(this.annotations);
+        result = 31 * result + Objects.hashCode(this.configDigest);
+        result = 31 * result + Objects.hashCode(this.pushedBy);
+        result = 31 * result + Objects.hashCode(this.pushCount);
+        result = 31 * result + Objects.hashCode(this.instName);
+        return result;
+    }
+
+    @Override
+    public String toString() {
+        return "ArtifactManifestView(" + "id=" + this.id + ", instId=" + this.instId + ", repoId=" + this.repoId
+                + ", repoName=" + this.repoName + ", tagName=" + this.tagName + ", fullName=" + this.fullName
+                + ", artifactCreated=" + this.artifactCreated + ", artifactLastPushed=" + this.artifactLastPushed
+                + ", lastPulled=" + this.lastPulled + ", manifestId=" + this.manifestId + ", digest=" + this.digest
+                + ", mediaType=" + this.mediaType + ", size=" + this.size + ", compressedSize=" + this.compressedSize
+                + ", osArch=" + this.osArch + ", os=" + this.os + ", osVersion=" + this.osVersion + ", variant="
+                + this.variant + ", features=" + this.features + ", parentDigest=" + this.parentDigest
+                + ", manifestCreated=" + this.manifestCreated + ", manifestLastPushed=" + this.manifestLastPushed
+                + ", annotations=" + this.annotations + ", configDigest=" + this.configDigest + ", pushedBy="
+                + this.pushedBy + ", pushCount=" + this.pushCount + ", instName=" + this.instName + ")";
+    }
+
+    public ArtifactManifestView() {}
 }

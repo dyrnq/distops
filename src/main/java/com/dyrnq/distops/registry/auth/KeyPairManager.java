@@ -2,17 +2,18 @@ package com.dyrnq.distops.registry.auth;
 
 import java.util.HashMap;
 import java.util.Map;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Component;
 import org.noear.solon.annotation.Inject;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * Key pair management service for token authentication
  * Provides unified interface for generating and managing EC, RSA and HMAC key pairs
  */
-@Slf4j
 @Component
 public class KeyPairManager {
+    private static final Logger log = LoggerFactory.getLogger(KeyPairManager.class);
 
     @Inject
     private ECKeyPairGenerator ecKeyPairGenerator;

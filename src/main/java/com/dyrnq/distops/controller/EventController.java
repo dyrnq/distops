@@ -23,15 +23,16 @@ import java.io.IOException;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.Objects;
-import lombok.extern.slf4j.Slf4j;
 import org.apache.commons.io.FileUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.noear.solon.annotation.*;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Controller
 @Mapping("event")
-@Slf4j
 public class EventController {
+    private static final Logger log = LoggerFactory.getLogger(EventController.class);
 
     private static final java.util.concurrent.ExecutorService EVENT_EXECUTOR =
             java.util.concurrent.Executors.newFixedThreadPool(2, r -> {

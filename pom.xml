@@ -52,12 +52,6 @@
                 <artifactId>asm</artifactId>
                 <version>9.11.1</version>
             </dependency>
-            <!-- 1.18.46 -> 1.18.48, must match the annotationProcessorPaths pin -->
-            <dependency>
-                <groupId>org.projectlombok</groupId>
-                <artifactId>lombok</artifactId>
-                <version>1.18.48</version>
-            </dependency>
             <!-- 1.4.9, pulled in by wood-solon-plugin. solon-parent only
                  declares a <wood.version> property but never manages org.noear:wood
                  itself, so the property override does not reach it; only an explicit
@@ -278,12 +272,6 @@
             <artifactId>tsid-creator</artifactId>
             <version>5.2.6</version>
         </dependency>
-        <!--Lombok-->
-        <dependency>
-            <groupId>org.projectlombok</groupId>
-            <artifactId>lombok</artifactId>
-            <optional>true</optional>
-        </dependency>
         <dependency>
             <groupId>org.jooq</groupId>
             <artifactId>jool</artifactId>
@@ -398,13 +386,6 @@
                     <source>21</source>
                     <target>21</target>
                     <encoding>UTF-8</encoding>
-                    <annotationProcessorPaths>
-                        <path>
-                            <groupId>org.projectlombok</groupId>
-                            <artifactId>lombok</artifactId>
-                            <version>1.18.48</version>
-                        </path>
-                    </annotationProcessorPaths>
                 </configuration>
             </plugin>
             <plugin>

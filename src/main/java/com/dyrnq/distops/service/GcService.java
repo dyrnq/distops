@@ -10,15 +10,16 @@ import com.dyrnq.distops.model.Inst;
 import java.io.File;
 import java.util.*;
 import java.util.stream.Collectors;
-import lombok.extern.slf4j.Slf4j;
 import org.apache.commons.io.FileUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.noear.solon.annotation.Component;
 import org.noear.solon.annotation.Inject;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Component
-@Slf4j
 public class GcService {
+    private static final Logger log = LoggerFactory.getLogger(GcService.class);
 
     @Inject
     HomeDir homeDir;

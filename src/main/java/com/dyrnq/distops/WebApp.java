@@ -6,7 +6,6 @@ import freemarker.template.Configuration;
 import freemarker.template.TemplateException;
 import freemarker.template.TemplateExceptionHandler;
 import java.util.Set;
-import lombok.extern.slf4j.Slf4j;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.commons.lang3.Strings;
 import org.noear.snack4.ONode;
@@ -15,11 +14,13 @@ import org.noear.solon.annotation.SolonMain;
 import org.noear.solon.scheduling.annotation.EnableScheduling;
 import org.noear.solon.view.freemarker.FreemarkerRender;
 import org.noear.wood.WoodConfig;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
-@Slf4j
 @SolonMain
 @EnableScheduling
 public class WebApp {
+    private static final Logger log = LoggerFactory.getLogger(WebApp.class);
 
     public static void main(String[] args) {
         // CLI dispatch: "java -jar distops.jar cli jwt" runs CLI without starting server

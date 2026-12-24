@@ -5,14 +5,16 @@ import cn.hutool.json.JSONUtil;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Controller;
 import org.noear.solon.annotation.Mapping;
 import org.noear.solon.annotation.Param;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Controller
-@Slf4j
 public class TestController {
+    private static final Logger log = LoggerFactory.getLogger(TestController.class);
+
     @Mapping("test/?")
     public String test(@Param List<String> scope) {
         log.info("test");

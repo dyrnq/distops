@@ -1,12 +1,12 @@
 package com.dyrnq.distops.model;
 
 import java.io.Serializable;
-import lombok.Data;
+import java.util.Objects;
 import org.noear.wood.annotation.*;
+
 // import io.swagger.v3.oas.annotations.media.Schema;
 
 @Table("artifact_manifest_oci_view")
-@Data
 // VIEW
 // @Schema(name = "ArtifactManifestOciView", description = "VIEW")
 public class ArtifactManifestOciView implements Serializable {
@@ -264,4 +264,297 @@ public class ArtifactManifestOciView implements Serializable {
 
     // Customize END
 
+    public Long getId() {
+        return this.id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public String getTagName() {
+        return this.tagName;
+    }
+
+    public void setTagName(String tagName) {
+        this.tagName = tagName;
+    }
+
+    public String getFullName() {
+        return this.fullName;
+    }
+
+    public void setFullName(String fullName) {
+        this.fullName = fullName;
+    }
+
+    public Long getRepoId() {
+        return this.repoId;
+    }
+
+    public void setRepoId(Long repoId) {
+        this.repoId = repoId;
+    }
+
+    public String getRepoName() {
+        return this.repoName;
+    }
+
+    public void setRepoName(String repoName) {
+        this.repoName = repoName;
+    }
+
+    public Long getInstId() {
+        return this.instId;
+    }
+
+    public void setInstId(Long instId) {
+        this.instId = instId;
+    }
+
+    public Long getManifestListId() {
+        return this.manifestListId;
+    }
+
+    public void setManifestListId(Long manifestListId) {
+        this.manifestListId = manifestListId;
+    }
+
+    public String getManifestListDigest() {
+        return this.manifestListDigest;
+    }
+
+    public void setManifestListDigest(String manifestListDigest) {
+        this.manifestListDigest = manifestListDigest;
+    }
+
+    public String getParentMediaType() {
+        return this.parentMediaType;
+    }
+
+    public void setParentMediaType(String parentMediaType) {
+        this.parentMediaType = parentMediaType;
+    }
+
+    public Long getManifestListSize() {
+        return this.manifestListSize;
+    }
+
+    public void setManifestListSize(Long manifestListSize) {
+        this.manifestListSize = manifestListSize;
+    }
+
+    public Long getManifestListCompressedSize() {
+        return this.manifestListCompressedSize;
+    }
+
+    public void setManifestListCompressedSize(Long manifestListCompressedSize) {
+        this.manifestListCompressedSize = manifestListCompressedSize;
+    }
+
+    public java.time.LocalDateTime getManifestListCreated() {
+        return this.manifestListCreated;
+    }
+
+    public void setManifestListCreated(java.time.LocalDateTime manifestListCreated) {
+        this.manifestListCreated = manifestListCreated;
+    }
+
+    public Long getChildManifestId() {
+        return this.childManifestId;
+    }
+
+    public void setChildManifestId(Long childManifestId) {
+        this.childManifestId = childManifestId;
+    }
+
+    public String getChildDigest() {
+        return this.childDigest;
+    }
+
+    public void setChildDigest(String childDigest) {
+        this.childDigest = childDigest;
+    }
+
+    public String getOsArch() {
+        return this.osArch;
+    }
+
+    public void setOsArch(String osArch) {
+        this.osArch = osArch;
+    }
+
+    public String getOs() {
+        return this.os;
+    }
+
+    public void setOs(String os) {
+        this.os = os;
+    }
+
+    public String getVariant() {
+        return this.variant;
+    }
+
+    public void setVariant(String variant) {
+        this.variant = variant;
+    }
+
+    public Long getChildSize() {
+        return this.childSize;
+    }
+
+    public void setChildSize(Long childSize) {
+        this.childSize = childSize;
+    }
+
+    public Long getChildCompressedSize() {
+        return this.childCompressedSize;
+    }
+
+    public void setChildCompressedSize(Long childCompressedSize) {
+        this.childCompressedSize = childCompressedSize;
+    }
+
+    public String getChildMediaType() {
+        return this.childMediaType;
+    }
+
+    public void setChildMediaType(String childMediaType) {
+        this.childMediaType = childMediaType;
+    }
+
+    public String getOsVersion() {
+        return this.osVersion;
+    }
+
+    public void setOsVersion(String osVersion) {
+        this.osVersion = osVersion;
+    }
+
+    public String getFeatures() {
+        return this.features;
+    }
+
+    public void setFeatures(String features) {
+        this.features = features;
+    }
+
+    public java.time.LocalDateTime getChildCreated() {
+        return this.childCreated;
+    }
+
+    public void setChildCreated(java.time.LocalDateTime childCreated) {
+        this.childCreated = childCreated;
+    }
+
+    public String getAnnotations() {
+        return this.annotations;
+    }
+
+    public void setAnnotations(String annotations) {
+        this.annotations = annotations;
+    }
+
+    public String getConfigDigest() {
+        return this.configDigest;
+    }
+
+    public void setConfigDigest(String configDigest) {
+        this.configDigest = configDigest;
+    }
+
+    public String getInstName() {
+        return this.instName;
+    }
+
+    public void setInstName(String instName) {
+        this.instName = instName;
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) {
+            return true;
+        }
+        if (!(o instanceof ArtifactManifestOciView)) {
+            return false;
+        }
+        ArtifactManifestOciView other = (ArtifactManifestOciView) o;
+        return Objects.equals(this.id, other.id)
+                && Objects.equals(this.tagName, other.tagName)
+                && Objects.equals(this.fullName, other.fullName)
+                && Objects.equals(this.repoId, other.repoId)
+                && Objects.equals(this.repoName, other.repoName)
+                && Objects.equals(this.instId, other.instId)
+                && Objects.equals(this.manifestListId, other.manifestListId)
+                && Objects.equals(this.manifestListDigest, other.manifestListDigest)
+                && Objects.equals(this.parentMediaType, other.parentMediaType)
+                && Objects.equals(this.manifestListSize, other.manifestListSize)
+                && Objects.equals(this.manifestListCompressedSize, other.manifestListCompressedSize)
+                && Objects.equals(this.manifestListCreated, other.manifestListCreated)
+                && Objects.equals(this.childManifestId, other.childManifestId)
+                && Objects.equals(this.childDigest, other.childDigest)
+                && Objects.equals(this.osArch, other.osArch)
+                && Objects.equals(this.os, other.os)
+                && Objects.equals(this.variant, other.variant)
+                && Objects.equals(this.childSize, other.childSize)
+                && Objects.equals(this.childCompressedSize, other.childCompressedSize)
+                && Objects.equals(this.childMediaType, other.childMediaType)
+                && Objects.equals(this.osVersion, other.osVersion)
+                && Objects.equals(this.features, other.features)
+                && Objects.equals(this.childCreated, other.childCreated)
+                && Objects.equals(this.annotations, other.annotations)
+                && Objects.equals(this.configDigest, other.configDigest)
+                && Objects.equals(this.instName, other.instName);
+    }
+
+    @Override
+    public int hashCode() {
+        int result = 1;
+        result = 31 * result + Objects.hashCode(this.id);
+        result = 31 * result + Objects.hashCode(this.tagName);
+        result = 31 * result + Objects.hashCode(this.fullName);
+        result = 31 * result + Objects.hashCode(this.repoId);
+        result = 31 * result + Objects.hashCode(this.repoName);
+        result = 31 * result + Objects.hashCode(this.instId);
+        result = 31 * result + Objects.hashCode(this.manifestListId);
+        result = 31 * result + Objects.hashCode(this.manifestListDigest);
+        result = 31 * result + Objects.hashCode(this.parentMediaType);
+        result = 31 * result + Objects.hashCode(this.manifestListSize);
+        result = 31 * result + Objects.hashCode(this.manifestListCompressedSize);
+        result = 31 * result + Objects.hashCode(this.manifestListCreated);
+        result = 31 * result + Objects.hashCode(this.childManifestId);
+        result = 31 * result + Objects.hashCode(this.childDigest);
+        result = 31 * result + Objects.hashCode(this.osArch);
+        result = 31 * result + Objects.hashCode(this.os);
+        result = 31 * result + Objects.hashCode(this.variant);
+        result = 31 * result + Objects.hashCode(this.childSize);
+        result = 31 * result + Objects.hashCode(this.childCompressedSize);
+        result = 31 * result + Objects.hashCode(this.childMediaType);
+        result = 31 * result + Objects.hashCode(this.osVersion);
+        result = 31 * result + Objects.hashCode(this.features);
+        result = 31 * result + Objects.hashCode(this.childCreated);
+        result = 31 * result + Objects.hashCode(this.annotations);
+        result = 31 * result + Objects.hashCode(this.configDigest);
+        result = 31 * result + Objects.hashCode(this.instName);
+        return result;
+    }
+
+    @Override
+    public String toString() {
+        return "ArtifactManifestOciView(" + "id=" + this.id + ", tagName=" + this.tagName + ", fullName="
+                + this.fullName + ", repoId=" + this.repoId + ", repoName=" + this.repoName + ", instId=" + this.instId
+                + ", manifestListId=" + this.manifestListId + ", manifestListDigest=" + this.manifestListDigest
+                + ", parentMediaType=" + this.parentMediaType + ", manifestListSize=" + this.manifestListSize
+                + ", manifestListCompressedSize=" + this.manifestListCompressedSize + ", manifestListCreated="
+                + this.manifestListCreated + ", childManifestId=" + this.childManifestId + ", childDigest="
+                + this.childDigest + ", osArch=" + this.osArch + ", os=" + this.os + ", variant=" + this.variant
+                + ", childSize=" + this.childSize + ", childCompressedSize=" + this.childCompressedSize
+                + ", childMediaType=" + this.childMediaType + ", osVersion=" + this.osVersion + ", features="
+                + this.features + ", childCreated=" + this.childCreated + ", annotations=" + this.annotations
+                + ", configDigest=" + this.configDigest + ", instName=" + this.instName + ")";
+    }
+
+    public ArtifactManifestOciView() {}
 }

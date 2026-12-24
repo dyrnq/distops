@@ -9,7 +9,6 @@ import com.dyrnq.distops.model.User;
 import com.dyrnq.distops.service.BusinessLogic;
 import com.dyrnq.utils.BCryptPasswordEncoder;
 import java.util.List;
-import lombok.extern.slf4j.Slf4j;
 import org.apache.commons.lang3.StringUtils;
 import org.noear.solon.annotation.Controller;
 import org.noear.solon.annotation.Inject;
@@ -18,11 +17,14 @@ import org.noear.solon.core.handle.Context;
 import org.noear.solon.core.handle.Result;
 import org.noear.solon.i18n.I18nUtil;
 import org.noear.wood.IPage;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Mapping("api/user")
 @Controller
-@Slf4j
 public class UserController extends ApiController {
+    private static final Logger log = LoggerFactory.getLogger(UserController.class);
+
     @Inject
     UserMapper userMapper;
 

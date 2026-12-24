@@ -16,7 +16,6 @@ import com.dyrnq.utils.IDUtils;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
-import lombok.extern.slf4j.Slf4j;
 import org.apache.commons.lang3.Strings;
 import org.noear.solon.annotation.Controller;
 import org.noear.solon.annotation.Inject;
@@ -28,12 +27,14 @@ import org.noear.solon.validation.annotation.Valid;
 import org.noear.wood.IPage;
 import org.noear.wood.MapperWhereQ;
 import org.noear.wood.ext.Act1;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Mapping("api/inst")
 @Controller
 @Valid
-@Slf4j
 public class InstController extends ApiController {
+    private static final Logger log = LoggerFactory.getLogger(InstController.class);
 
     @Inject
     InstMapper instMapper;

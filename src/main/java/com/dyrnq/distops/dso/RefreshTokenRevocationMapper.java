@@ -1,15 +1,16 @@
 package com.dyrnq.distops.dso;
 
 import com.dyrnq.distops.model.RefreshTokenRevocation;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Component;
 import org.noear.solon.annotation.Inject;
 import org.noear.wood.DbContext;
 import org.noear.wood.mapper.BaseMapperWrap;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Component
-@Slf4j
 public class RefreshTokenRevocationMapper extends BaseMapperWrap<RefreshTokenRevocation> {
+    private static final Logger log = LoggerFactory.getLogger(RefreshTokenRevocationMapper.class);
 
     public RefreshTokenRevocationMapper() {
         super(null, RefreshTokenRevocation.class, RefreshTokenRevocation.TABLE_NAME);

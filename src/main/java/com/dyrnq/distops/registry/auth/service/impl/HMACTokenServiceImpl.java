@@ -7,15 +7,15 @@ import com.dyrnq.distops.registry.auth.util.NimbusJwtService;
 import com.nimbusds.jose.JOSEException;
 import java.util.List;
 import java.util.Map;
-import lombok.RequiredArgsConstructor;
-import lombok.extern.slf4j.Slf4j;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * HMAC Token Service Implementation using Nimbus JOSE+JWT
  */
-@Slf4j
-@RequiredArgsConstructor
 public class HMACTokenServiceImpl implements ITokenService {
+    private static final Logger log = LoggerFactory.getLogger(HMACTokenServiceImpl.class);
+
     private final Inst inst;
     private final NimbusJwtService nimbusJwtService = new NimbusJwtService();
     private String algorithm;
@@ -87,5 +87,9 @@ public class HMACTokenServiceImpl implements ITokenService {
             log.error("Failed to create HMAC token", e);
             throw new RuntimeException("Failed to create HMAC token", e);
         }
+    }
+
+    public HMACTokenServiceImpl(Inst inst) {
+        this.inst = inst;
     }
 }

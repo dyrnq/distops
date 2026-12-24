@@ -18,13 +18,14 @@ import com.dyrnq.utils.IDUtils;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Controller;
 import org.noear.solon.annotation.Inject;
 import org.noear.solon.annotation.Mapping;
 import org.noear.solon.core.handle.Context;
 import org.noear.solon.core.handle.Result;
 import org.noear.solon.validation.annotation.Numeric;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * Account Management Controller
@@ -32,8 +33,8 @@ import org.noear.solon.validation.annotation.Numeric;
  */
 @Mapping("api/account")
 @Controller
-@Slf4j
 public class AccountController extends ApiController {
+    private static final Logger log = LoggerFactory.getLogger(AccountController.class);
 
     @Inject
     AccountMapper accountMapper;

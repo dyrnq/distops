@@ -3,15 +3,16 @@ package com.dyrnq.distops.dso;
 import com.dyrnq.distops.model.*;
 import com.dyrnq.distops.model.Artifact;
 import java.util.*;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Component;
 import org.noear.solon.annotation.Inject;
 import org.noear.wood.DbContext;
 import org.noear.wood.mapper.BaseMapperWrap;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Component
-@Slf4j
 public class ArtifactMapper extends BaseMapperWrap<Artifact> {
+    private static final Logger log = LoggerFactory.getLogger(ArtifactMapper.class);
 
     public ArtifactMapper() {
         super(null, Artifact.class, Artifact.TABLE_NAME);

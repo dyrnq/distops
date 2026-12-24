@@ -9,9 +9,10 @@ import io.jsonwebtoken.Jwts;
 import java.util.Date;
 import java.util.UUID;
 import javax.crypto.SecretKey;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Component;
 import org.noear.solon.annotation.Inject;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * Issues and verifies OAuth-style refresh tokens.
@@ -33,8 +34,8 @@ import org.noear.solon.annotation.Inject;
  * A refresh token cannot be used as an API access token, and vice versa.
  */
 @Component
-@Slf4j
 public class RefreshTokenService {
+    private static final Logger log = LoggerFactory.getLogger(RefreshTokenService.class);
 
     @Inject("secretKey")
     private SecretKey signingKey;

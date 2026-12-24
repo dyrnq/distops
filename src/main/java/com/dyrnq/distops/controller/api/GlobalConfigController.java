@@ -6,16 +6,17 @@ import com.dyrnq.distops.dso.GlobalConfigMapper;
 import com.dyrnq.distops.model.GlobalConfig;
 import java.util.LinkedHashMap;
 import java.util.Map;
-import lombok.extern.slf4j.Slf4j;
 import org.noear.solon.annotation.Controller;
 import org.noear.solon.annotation.Inject;
 import org.noear.solon.annotation.Mapping;
 import org.noear.solon.core.handle.Result;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Mapping("api/globalConfig")
 @Controller
-@Slf4j
 public class GlobalConfigController extends ApiController {
+    private static final Logger log = LoggerFactory.getLogger(GlobalConfigController.class);
 
     @Inject
     GlobalConfigMapper globalConfigMapper;

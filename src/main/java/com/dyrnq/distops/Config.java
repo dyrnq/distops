@@ -7,7 +7,6 @@ import java.io.File;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 import javax.crypto.SecretKey;
-import lombok.extern.slf4j.Slf4j;
 import org.apache.commons.io.FileUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.noear.solon.annotation.Bean;
@@ -15,10 +14,13 @@ import org.noear.solon.annotation.Configuration;
 import org.noear.solon.annotation.Inject;
 import org.noear.solon.i18n.LocaleResolver;
 import org.noear.solon.i18n.impl.LocaleResolverCookie;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Configuration
-@Slf4j
 public class Config {
+    private static final Logger log = LoggerFactory.getLogger(Config.class);
+
     @Inject("${solon.app.name}")
     String projectName;
 

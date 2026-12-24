@@ -9,14 +9,15 @@ import java.security.interfaces.RSAPrivateKey;
 import java.util.Date;
 import java.util.List;
 import java.util.Map;
-import lombok.extern.slf4j.Slf4j;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * JWT Token Service using Nimbus JOSE+JWT
  * Supports EC (ES256/ES384/ES512), RSA (RS256/RS384/RS512/PS256/PS384/PS512), and HMAC (HS256/HS384/HS512)
  */
-@Slf4j
 public class NimbusJwtService {
+    private static final Logger log = LoggerFactory.getLogger(NimbusJwtService.class);
 
     private JWSAlgorithm algorithm;
     private JWSSigner signer;
